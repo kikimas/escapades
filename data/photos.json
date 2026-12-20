@@ -1,0 +1,482 @@
+{
+"caen-hommes": {
+"img": "img/photos/caen-hommes.jpg",
+"thumb": "img/photos/caen-hommes-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Mairie_de_Caen_7.JPG",
+"artist": "Viault",
+"license": "CC BY-SA 3.0",
+"file": "Mairie_de_Caen_7.JPG"
+},
+"bayeux": {
+"img": "img/photos/bayeux.jpg",
+"thumb": "img/photos/bayeux-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre_Dame_-_Bayeux_(FR14)_-_2021-11-11_-_17.jpg",
+"artist": "Chabe01",
+"license": "CC BY-SA 4.0",
+"file": "Cathédrale_Notre_Dame_-_Bayeux_(FR14)_-_2021-11-11_-_17.jpg"
+},
+"falaise": {
+"img": "img/photos/falaise.jpg",
+"thumb": "img/photos/falaise-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Chateau_de_Falaise_2008.jpg",
+"artist": "Viault",
+"license": "CC BY-SA 4.0",
+"file": "Chateau_de_Falaise_2008.jpg"
+},
+"cerisy-abbaye": {
+"img": "img/photos/cerisy-abbaye.jpg",
+"thumb": "img/photos/cerisy-abbaye-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:FranceNormandieCerisyLaForetAbbaye.jpg",
+"artist": "Ikmo-ned",
+"license": "CC BY-SA 3.0",
+"file": "FranceNormandieCerisyLaForetAbbaye.jpg"
+},
+"creully": {
+"img": "img/photos/creully.jpg",
+"thumb": "img/photos/creully-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Chateau_de_creully_1.JPG",
+"artist": "elfabriciodelamancha",
+"license": "Public domain",
+"file": "Chateau_de_creully_1.JPG"
+},
+"fontaine-henry": {
+"img": "img/photos/fontaine-henry.jpg",
+"thumb": "img/photos/fontaine-henry-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:FranceNormandieFontaineHenryChateauEtChapelle.jpg",
+"artist": "Ikmo-ned",
+"license": "CC BY-SA 3.0",
+"file": "FranceNormandieFontaineHenryChateauEtChapelle.jpg"
+},
+"balleroy": {
+"img": "img/photos/balleroy.jpg",
+"thumb": "img/photos/balleroy-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Chateau_de_Balleroy.JPG",
+"artist": "Anue",
+"license": "Public domain",
+"file": "Chateau_de_Balleroy.JPG"
+},
+"crevecoeur": {
+"img": "img/photos/crevecoeur.jpg",
+"thumb": "img/photos/crevecoeur-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Crevecoeurenauge_chateau_donjon_logis.JPG",
+"artist": "Karldupart",
+"license": "CC BY 3.0",
+"file": "Crevecoeurenauge_chateau_donjon_logis.JPG"
+},
+"st-germain-livet": {
+"img": "img/photos/st-germain-livet.jpg",
+"thumb": "img/photos/st-germain-livet-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Normandie_Calvados_Livet_tango7174.jpg",
+"artist": "Tango7174",
+"license": "CC BY-SA 4.0",
+"file": "Normandie_Calvados_Livet_tango7174.jpg"
+},
+"vendeuvre": {
+"img": "img/photos/vendeuvre.jpg",
+"thumb": "img/photos/vendeuvre-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teaudeVendeuvre.jpg",
+"artist": "Teysla",
+"license": "CC BY-SA 3.0",
+"file": "ChâteaudeVendeuvre.jpg"
+},
+"pontecoulant": {
+"img": "img/photos/pontecoulant.jpg",
+"thumb": "img/photos/pontecoulant-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Ch-Pontecoulant-avt.JPG",
+"artist": "Angel2503",
+"license": "CC BY-SA 3.0",
+"file": "Ch-Pontecoulant-avt.JPG"
+},
+"canon": {
+"img": "img/photos/canon.jpg",
+"thumb": "img/photos/canon-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Chateau_de_canon_XVIIe_1.JPG",
+"artist": "Koreus",
+"license": "Public domain",
+"file": "Chateau_de_canon_XVIIe_1.JPG"
+},
+"mondaye": {
+"img": "img/photos/mondaye.jpg",
+"thumb": "img/photos/mondaye-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Mondaye-Abbaye-_Cr%C3%A9dit_photos_%C3%89ric_Garault.jpg",
+"artist": "Crédit photos Éric Garault",
+"license": "CC BY-SA 4.0",
+"file": "Mondaye-Abbaye-_Crédit_photos_Éric_Garault.jpg"
+},
+"st-pierre-dives": {
+"img": "img/photos/st-pierre-dives.jpg",
+"thumb": "img/photos/st-pierre-dives-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Abb-st-pierre1.jpg",
+"artist": "Laurent Hosansky Goéland",
+"license": "CC BY 3.0",
+"file": "Abb-st-pierre1.jpg"
+},
+"tumulus-hogue": {
+"img": "img/photos/tumulus-hogue.jpg",
+"thumb": "img/photos/tumulus-hogue-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Tumulus_Hogue.JPG",
+"artist": "Roi.dagobert",
+"license": "CC BY-SA 3.0",
+"file": "Tumulus_Hogue.JPG"
+},
+"dives": {
+"img": "img/photos/dives.jpg",
+"thumb": "img/photos/dives-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:2021_Dives_(76)_manoir_boishibou.jpg",
+"artist": "Philippe Alès",
+"license": "CC BY-SA 4.0",
+"file": "2021_Dives_(76)_manoir_boishibou.jpg"
+},
+"beuvron": {
+"img": "img/photos/beuvron.jpg",
+"thumb": "img/photos/beuvron-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Beuvron-en-Auge_plein.JPG",
+"artist": "Cicero",
+"license": "CC BY-SA 3.0",
+"file": "Beuvron-en-Auge_plein.JPG"
+},
+"honfleur": {
+"img": "img/photos/honfleur.jpg",
+"thumb": "img/photos/honfleur-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:20210825_Honfleur_-25.jpg",
+"artist": "Monster4711",
+"license": "CC BY-SA 4.0",
+"file": "20210825_Honfleur_-25.jpg"
+},
+"lisieux": {
+"img": "img/photos/lisieux.jpg",
+"thumb": "img/photos/lisieux-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Basilique_Sainte-Th%C3%A9r%C3%A8se_de_Lisieux-2876.jpg",
+"artist": "Raimond Spekking",
+"license": "CC BY-SA 4.0",
+"file": "Basilique_Sainte-Thérèse_de_Lisieux-2876.jpg"
+},
+"argouges": {
+"img": "img/photos/argouges.jpg",
+"thumb": "img/photos/argouges-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Vaux-sur-Aure.jpg",
+"artist": "Myrabella",
+"license": "CC BY-SA 3.0",
+"file": "Vaux-sur-Aure.jpg"
+},
+"foret-cerisy": {
+"img": "img/photos/foret-cerisy.jpg",
+"thumb": "img/photos/foret-cerisy-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Foret_de_Cerisy.jpg",
+"artist": "Roi.dagobert",
+"license": "CC BY-SA 3.0",
+"file": "Foret_de_Cerisy.jpg"
+},
+"roche-oetre": {
+"img": "img/photos/roche-oetre.jpg",
+"thumb": "img/photos/roche-oetre-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:LA_ROCHE_D_OERTE_02.jpg",
+"artist": "Calips",
+"license": "CC BY-SA 3.0",
+"file": "LA_ROCHE_D_OERTE_02.jpg"
+},
+"memorial": {
+"img": "img/photos/memorial.jpg",
+"thumb": "img/photos/memorial-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:M%C3%A9morial-de-Caen.jpg",
+"artist": "Mémorial de Caen",
+"license": "CC BY-SA 4.0",
+"file": "Mémorial-de-Caen.jpg"
+},
+"ardenne": {
+"img": "img/photos/ardenne.jpg",
+"thumb": "img/photos/ardenne-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:The_Abbey_d%27Ardenne_in_Normandy,_France.jpg",
+"artist": "Pahcal123",
+"license": "CC BY-SA 4.0",
+"file": "The_Abbey_d'Ardenne_in_Normandy,_France.jpg"
+},
+"pegasus": {
+"img": "img/photos/pegasus.jpg",
+"thumb": "img/photos/pegasus-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:03_Pegasus_Bridge2.JPG",
+"artist": "SiMCard25",
+"license": "CC BY-SA 3.0",
+"file": "03_Pegasus_Bridge2.JPG"
+},
+"juno": {
+"img": "img/photos/juno.jpg",
+"thumb": "img/photos/juno-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Juno_Beach_Centre.JPG",
+"artist": "Dr. Alexander Mayer",
+"license": "CC BY-SA 3.0",
+"file": "Juno_Beach_Centre.JPG"
+},
+"arromanches": {
+"img": "img/photos/arromanches.jpg",
+"thumb": "img/photos/arromanches-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Arromanches_plage.jpg",
+"artist": "Myrabella",
+"license": "CC BY-SA 3.0",
+"file": "Arromanches_plage.jpg"
+},
+"longues": {
+"img": "img/photos/longues.jpg",
+"thumb": "img/photos/longues-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Longues-sur-Mer_Battery.jpg",
+"artist": "Sorin Lingureanu",
+"license": "Public domain",
+"file": "Longues-sur-Mer_Battery.jpg"
+},
+"omaha": {
+"img": "img/photos/omaha.jpg",
+"thumb": "img/photos/omaha-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Normandy_American_Cemetery.png",
+"artist": "Hayden Soloviev",
+"license": "CC BY 4.0",
+"file": "Normandy_American_Cemetery.png"
+},
+"pointe-hoc": {
+"img": "img/photos/pointe-hoc.jpg",
+"thumb": "img/photos/pointe-hoc-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:01_Pointe_du_Hoc.jpg",
+"artist": "Myrabella",
+"license": "CC BY-SA 3.0",
+"file": "01_Pointe_du_Hoc.jpg"
+},
+"ste-mere": {
+"img": "img/photos/ste-mere.jpg",
+"thumb": "img/photos/ste-mere-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:StMereEgliseChurch.JPG",
+"artist": "Pete Hoffman",
+"license": "CC BY-SA 3.0",
+"file": "StMereEgliseChurch.JPG"
+},
+"ouistreham": {
+"img": "img/photos/ouistreham.jpg",
+"thumb": "img/photos/ouistreham-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Ouistreham_94.JPG",
+"artist": "Viault",
+"license": "CC BY-SA 3.0",
+"file": "Ouistreham_94.JPG"
+},
+"luc": {
+"img": "img/photos/luc.jpg",
+"thumb": "img/photos/luc-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Luc-sur-Mer_vue_de_la_jet%C3%A9e.jpg",
+"artist": "Roi.dagobert",
+"license": "CC BY-SA 3.0",
+"file": "Luc-sur-Mer_vue_de_la_jetée.jpg"
+},
+"cabourg": {
+"img": "img/photos/cabourg.jpg",
+"thumb": "img/photos/cabourg-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Le_Grand_H%C3%B4tel.jpg",
+"artist": "Cabourg14390",
+"license": "CC0",
+"file": "Le_Grand_Hôtel.jpg"
+},
+"vaches-noires": {
+"img": "img/photos/vaches-noires.jpg",
+"thumb": "img/photos/vaches-noires-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Vaches_Noires.jpg",
+"artist": "Gregory Deryckère",
+"license": "CC BY 2.5",
+"file": "Vaches_Noires.jpg"
+},
+"port-bessin": {
+"img": "img/photos/port-bessin.jpg",
+"thumb": "img/photos/port-bessin-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Port-en-Bessin-Huppain.jpg",
+"artist": "Myrabella",
+"license": "CC BY-SA 3.0",
+"file": "Port-en-Bessin-Huppain.jpg"
+},
+"grandcamp": {
+"img": "img/photos/grandcamp.jpg",
+"thumb": "img/photos/grandcamp-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Grandcamps-jetee.JPG",
+"artist": "Rundvald",
+"license": "Public domain",
+"file": "Grandcamps-jetee.JPG"
+},
+"deauville": {
+"img": "img/photos/deauville.jpg",
+"thumb": "img/photos/deauville-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:France-000638_-_Grand_Casino_(14974258481).jpg",
+"artist": "Dennis G. Jarvis",
+"license": "CC BY-SA 2.0",
+"file": "France-000638_-_Grand_Casino_(14974258481).jpg"
+},
+"clecy": {
+"img": "img/photos/clecy.jpg",
+"thumb": "img/photos/clecy-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Clecy_Viaduc_01.JPG",
+"artist": "Calips",
+"license": "CC BY-SA 3.0",
+"file": "Clecy_Viaduc_01.JPG"
+},
+"mont-pincon": {
+"img": "img/photos/mont-pincon.jpg",
+"thumb": "img/photos/mont-pincon-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Vue_sur_le_Mont_Pin%C3%A7on.JPG",
+"artist": "Mrobdu",
+"license": "CC BY-SA 4.0",
+"file": "Vue_sur_le_Mont_Pinçon.JPG"
+},
+"livarot": {
+"img": "img/photos/livarot.jpg",
+"thumb": "img/photos/livarot-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Livarot_(fromage)_02.jpg",
+"artist": "Coyau",
+"license": "CC BY-SA 3.0",
+"file": "Livarot_(fromage)_02.jpg"
+},
+"cambremer": {
+"img": "img/photos/cambremer.jpg",
+"thumb": "img/photos/cambremer-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Chateau-les-bruyeres-cambremer.jpg",
+"artist": "Phyldesbruyeres",
+"license": "CC BY-SA 3.0",
+"file": "Chateau-les-bruyeres-cambremer.jpg"
+},
+"pont-eveque": {
+"img": "img/photos/pont-eveque.jpg",
+"thumb": "img/photos/pont-eveque-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_ville_de_Pont-l%27%C3%89v%C3%AAque.jpg",
+"artist": "ChBougui",
+"license": "CC BY-SA 4.0",
+"file": "Hôtel_de_ville_de_Pont-l'Évêque.jpg"
+},
+"villedieu": {
+"img": "img/photos/villedieu.jpg",
+"thumb": "img/photos/villedieu-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:FranceNormandieVilledieuLesPoelesHotelDeVille.jpg",
+"artist": "Ikmo-ned",
+"license": "CC BY-SA 3.0",
+"file": "FranceNormandieVilledieuLesPoelesHotelDeVille.jpg"
+},
+"grimbosq": {
+"img": "img/photos/grimbosq.jpg",
+"thumb": "img/photos/grimbosq-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:For%C3%AAt_Grimbosq.jpg",
+"artist": "Pradigue",
+"license": "CC BY-SA 3.0",
+"file": "Forêt_Grimbosq.jpg"
+},
+"pointe-siege": {
+"img": "img/photos/pointe-siege.jpg",
+"thumb": "img/photos/pointe-siege-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Ouistreham_Pointe_du_Si%C3%A8ge_tour.JPG",
+"artist": "Roi.dagobert",
+"license": "CC BY-SA 3.0",
+"file": "Ouistreham_Pointe_du_Siège_tour.JPG"
+},
+"marais-dives": {
+"img": "img/photos/marais-dives.jpg",
+"thumb": "img/photos/marais-dives-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Bavent_%C3%A9glise_de_Robehomme.JPG",
+"artist": "Roi.dagobert",
+"license": "CC BY-SA 3.0",
+"file": "Bavent_église_de_Robehomme.JPG"
+},
+"canisy": {
+"img": "img/photos/canisy.jpg",
+"thumb": "img/photos/canisy-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Mont_Canisy_Battery_(17).JPG",
+"artist": "DennisPeeters (talk)",
+"license": "Public domain",
+"file": "Mont_Canisy_Battery_(17).JPG"
+},
+"ste-honorine": {
+"img": "img/photos/ste-honorine.jpg",
+"thumb": "img/photos/ste-honorine-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_de_Sainte-Honorine-des-Pertes.jpg",
+"artist": "MathildeEtGeorges",
+"license": "CC BY-SA 3.0",
+"file": "Église_de_Sainte-Honorine-des-Pertes.jpg"
+},
+"rochers-parcs": {
+"img": "img/photos/rochers-parcs.jpg",
+"thumb": "img/photos/rochers-parcs-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Suisse_Normande_Orne.jpg",
+"artist": "Osbern",
+"license": "CC BY-SA 3.0",
+"file": "Suisse_Normande_Orne.jpg"
+},
+"dathee": {
+"img": "img/photos/dathee.jpg",
+"thumb": "img/photos/dathee-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:FranceNormandieStGermainDeTallLLVStManvieuBBarrage.jpg",
+"artist": "Ikmo-ned",
+"license": "CC BY-SA 3.0",
+"file": "FranceNormandieStGermainDeTallLLVStManvieuBBarrage.jpg"
+},
+"roches-ham": {
+"img": "img/photos/roches-ham.jpg",
+"thumb": "img/photos/roches-ham-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Roches_du_Ham_(10).jpg",
+"artist": "Xfigpower",
+"license": "CC BY-SA 3.0",
+"file": "Roches_du_Ham_(10).jpg"
+},
+"eraines": {
+"img": "img/photos/eraines.jpg",
+"thumb": "img/photos/eraines-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:RNN_Mesnil-Soleil_-_img_47055-56.jpg",
+"artist": "Pmau",
+"license": "CC BY-SA 4.0",
+"file": "RNN_Mesnil-Soleil_-_img_47055-56.jpg"
+},
+"fosse-arthour": {
+"img": "img/photos/fosse-arthour.jpg",
+"thumb": "img/photos/fosse-arthour-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Fosse_Arthour_-_Le_Gu%C3%A9_Saffray.jpg",
+"artist": "Xfigpower",
+"license": "CC BY-SA 3.0",
+"file": "Fosse_Arthour_-_Le_Gué_Saffray.jpg"
+},
+"rabodanges": {
+"img": "img/photos/rabodanges.jpg",
+"thumb": "img/photos/rabodanges-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:FranceNormandieRabodangesLac.jpg",
+"artist": "Ikmo-ned",
+"license": "CC BY-SA 3.0",
+"file": "FranceNormandieRabodangesLac.jpg"
+},
+"st-gabriel": {
+"img": "img/photos/st-gabriel.jpg",
+"thumb": "img/photos/st-gabriel-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Saint-Gabriel-Brecy-Abbaye.jpg",
+"artist": "Jean-Christophe BENOIST",
+"license": "CC BY 2.5",
+"file": "Saint-Gabriel-Brecy-Abbaye.jpg"
+},
+"chicheboville": {
+"img": "img/photos/chicheboville.jpg",
+"thumb": "img/photos/chicheboville-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Marais_12.jpg",
+"artist": "Coralie Arruego",
+"license": "CC BY-SA 4.0",
+"file": "Marais 12.jpg"
+},
+"british-memorial": {
+"img": "img/photos/british-memorial.jpg",
+"thumb": "img/photos/british-memorial-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:BritsihMemorial-VersurMer.jpg",
+"artist": "Dave osm",
+"license": "CC BY-SA 4.0",
+"file": "BritsihMemorial-VersurMer.jpg"
+},
+"thaon": {
+"img": "img/photos/thaon.jpg",
+"thumb": "img/photos/thaon-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Thaon_-_%C3%A9glise_Saint_Pierre.JPG",
+"artist": "Romain Bréget",
+"license": "CC BY-SA 3.0",
+"file": "Thaon_-_église_Saint_Pierre.JPG"
+},
+"caen-dames": {
+"img": "img/photos/caen-dames.jpg",
+"thumb": "img/photos/caen-dames-s.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Abbaye_aux_Dames_depuis_parc_d%27Ornano.jpg",
+"artist": "Loxyger",
+"license": "CC BY-SA 4.0",
+"file": "Abbaye aux Dames depuis parc d'Ornano.jpg"
+}
+}

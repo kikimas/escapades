@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Escapades</title>
+<meta name="description" content="Sorties du week-end autour de Caen : patrimoine, légendes, côte, terroir et randonnées sur cartes IGN.">
+<meta name="theme-color" content="#14232b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://data.geopf.fr" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css" rel="stylesheet">
+<link href="css/app.css" rel="stylesheet">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2.2 4.8-4.8 2.2 2.2-4.8z"/></symbol>
+  <symbol id="i-dice" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3.5"/><circle cx="9" cy="9" r="1.1" class="f"/><circle cx="15" cy="15" r="1.1" class="f"/><circle cx="15" cy="9" r="1.1" class="f"/><circle cx="9" cy="15" r="1.1" class="f"/><circle cx="12" cy="12" r="1.1" class="f"/></symbol>
+  <symbol id="i-boot" viewBox="0 0 24 24"><path d="M7 3h5l1 6 4 2.5c1.8 1.1 3 2.6 3 4.5v1H4V6z"/><path d="M4 20h16M8 9h4M8 12.5h5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3"/><path d="m10 8 2 2 3-3.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5 8 12l7 7"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16V12l1.8-4.6A2 2 0 0 1 8.7 6h6.6a2 2 0 0 1 1.9 1.4L19 12v4"/><rect x="3.5" y="12" width="17" height="5" rx="1.5"/><path d="M6 17v2M18 17v2"/><circle cx="7.5" cy="14.5" r=".6" class="f"/><circle cx="16.5" cy="14.5" r=".6" class="f"/></symbol>
+  <symbol id="i-mountain" viewBox="0 0 24 24"><path d="m3 19 6.5-11 4 6.5 2.5-3.5L21 19z"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M8.2 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.8"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 20V9M7 13.5l5-5 5 5M5 4h14"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+  <symbol id="i-locate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2" class="f"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5 21.5 20h-19z"/><path d="M12 10v4.5"/><circle cx="12" cy="17.3" r=".8" class="f"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  <symbol id="i-sunset" viewBox="0 0 24 24"><path d="M4 18h16M7 14.5a5 5 0 0 1 10 0M12 4v4M5.3 8.3l1.6 1.6M18.7 8.3l-1.6 1.6M2 14.5h2M20 14.5h2"/></symbol>
+  <symbol id="i-tide" viewBox="0 0 24 24"><path d="M3 15c2.2 0 2.2-2 4.5-2s2.3 2 4.5 2 2.2-2 4.5-2 2.3 2 4.5 2M3 19.5c2.2 0 2.2-2 4.5-2s2.3 2 4.5 2 2.2-2 4.5-2 2.3 2 4.5 2"/><path d="M12 4v6M9 7l3 3 3-3"/></symbol>
+  <symbol id="i-loop" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4v4.5h-4.5"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></symbol>
+  <symbol id="i-euro" viewBox="0 0 24 24"><path d="M17.5 6.5A6.5 6.5 0 1 0 17.5 17.5M4 10.5h9M4 13.5h9"/></symbol>
+  <symbol id="i-scroll" viewBox="0 0 24 24"><path d="M7 4h11a2 2 0 0 1 2 2v1h-4M7 4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V7"/><path d="M9 9h6M9 12.5h6M9 16h4"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r=".9" class="f"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h12l-2 4 2 4H5"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="17" cy="5.5" r="2.5"/><circle cx="7" cy="12" r="2.5"/><circle cx="17" cy="18.5" r="2.5"/><path d="m9.2 10.8 5.6-3.9M9.2 13.2l5.6 3.9"/></symbol>
+  <symbol id="w-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></symbol>
+  <symbol id="w-partly" viewBox="0 0 24 24"><path d="M9 4.5v1.5M3.8 6.8l1 1M2.5 12H4M14.2 6.8l-1 1"/><path d="M6 11.5a3.2 3.2 0 0 1 6.1-1.4"/><path d="M8 19.5h9.5a3.5 3.5 0 0 0 .3-7 5 5 0 0 0-9.6 1A3 3 0 0 0 8 19.5z"/></symbol>
+  <symbol id="w-cloud" viewBox="0 0 24 24"><path d="M7 18.5h10.5a4 4 0 0 0 .4-8 6 6 0 0 0-11.6 1.6A3.3 3.3 0 0 0 7 18.5z"/></symbol>
+  <symbol id="w-rain" viewBox="0 0 24 24"><path d="M7 15h10.5a4 4 0 0 0 .4-8 6 6 0 0 0-11.6 1.6A3.3 3.3 0 0 0 7 15z"/><path d="M8 18l-1 2.5M12 18l-1 2.5M16 18l-1 2.5"/></symbol>
+  <symbol id="w-storm" viewBox="0 0 24 24"><path d="M7 14.5h10.5a4 4 0 0 0 .4-8 6 6 0 0 0-11.6 1.6A3.3 3.3 0 0 0 7 14.5z"/><path d="m12.5 15-2 3.5h3l-2 3.5"/></symbol>
+  <symbol id="w-fog" viewBox="0 0 24 24"><path d="M7 13h10.5a4 4 0 0 0 .4-8 6 6 0 0 0-11.6 1.6A3.3 3.3 0 0 0 7 13z"/><path d="M4 16.5h16M6 20h12"/></symbol>
+  <symbol id="w-snow" viewBox="0 0 24 24"><path d="M7 14.5h10.5a4 4 0 0 0 .4-8 6 6 0 0 0-11.6 1.6A3.3 3.3 0 0 0 7 14.5z"/><path d="M9 18.5h.01M12 20.5h.01M15 18.5h.01" stroke-width="2.6"/></symbol>
+  <symbol id="w-wind" viewBox="0 0 24 24"><path d="M3 9h11a2.5 2.5 0 1 0-2.5-2.5M3 13h15a2.5 2.5 0 1 1-2.5 2.5M3 17h7"/></symbol>
+ </defs>
+</svg>
+
+<div id="app" class="booting">
+ <aside id="panel" aria-label="Escapades">
+  <div class="grab" id="grab" aria-hidden="true"><span></span></div>
+  <header class="brand">
+   <a href="#explorer" class="logo" aria-label="Escapades, accueil">
+    <svg viewBox="0 0 40 40" class="mark" aria-hidden="true"><rect width="40" height="40" rx="11" fill="var(--slate)"/><path d="M6 27c4-1.6 6.2-6.6 9.8-6.6 3.2 0 4 3.4 7.6 3.4 3.3 0 5.3-4.3 10.6-5.8V34H6z" fill="var(--grass)"/><path d="M6 31.5c3.5-1.7 6-1.7 9.4 0s6 1.7 9.3 0 6-1.7 9.3 0V34H6z" fill="var(--sea)"/><circle cx="27" cy="12.5" r="4.2" fill="var(--apple)"/></svg>
+    <span><b>Escapades</b><small>Sorties à moins d'une heure de Caen</small></span>
+   </a>
+  </header>
+  <nav class="tabs" id="tabs" aria-label="Sections">
+   <a href="#explorer" data-v="explorer"><svg><use href="#i-compass"/></svg><span>Explorer</span></a>
+   <a href="#surprise" data-v="surprise"><svg><use href="#i-dice"/></svg><span>Surprends-moi</span></a>
+   <a href="#randos" data-v="randos"><svg><use href="#i-boot"/></svg><span>Randos</span></a>
+   <a href="#carnet" data-v="carnet"><svg><use href="#i-book"/></svg><span>Carnet</span><i id="tab-count" hidden></i></a>
+  </nav>
+  <div class="views" id="views">
+
+   <section class="view" id="v-explorer" aria-labelledby="h-explorer">
+    <div class="vhead">
+     <h1 id="h-explorer">Où aller ce week-end ?</h1>
+     <label class="search"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="Un lieu, une légende, un fromage…" autocomplete="off" aria-label="Rechercher"><kbd>/</kbd></label>
+     <div class="chips" id="ex-themes" role="group" aria-label="Filtrer par thème"></div>
+     <div class="sortbar"><span id="ex-count"></span>
+      <label class="selectlike"><span class="sr">Trier par</span><select id="ex-sort"><option value="drive">Plus proches d'abord</option><option value="name">Ordre alphabétique</option><option value="todo">Pas encore faits d'abord</option></select></label>
+     </div>
+    </div>
+    <ol class="list" id="ex-list"></ol>
+   </section>
+
+   <section class="view" id="v-surprise" aria-labelledby="h-surprise">
+    <div class="vhead">
+     <h1 id="h-surprise">Surprends-moi</h1>
+     <p class="lede">Une idée de sortie tirée au sort, adaptée à la météo du week-end et à l'envie du moment.</p>
+    </div>
+    <div class="wx" id="wx" aria-live="polite"><div class="wx-load">Chargement de la météo à Caen…</div></div>
+    <form class="draw" id="draw" onsubmit="return false">
+     <fieldset><legend>Temps disponible</legend><div class="seg" id="d-dur">
+      <label><input type="radio" name="dur" value="" checked><span>Peu importe</span></label>
+      <label><input type="radio" name="dur" value="court"><span>2 h</span></label>
+      <label><input type="radio" name="dur" value="demi"><span>Demi-journée</span></label>
+      <label><input type="radio" name="dur" value="journee"><span>Journée</span></label></div></fieldset>
+     <fieldset><legend>Envie de</legend><div class="chips" id="d-themes"></div></fieldset>
+     <fieldset><legend>Météo prévue</legend><div class="seg" id="d-wx">
+      <label><input type="radio" name="wx" value="" checked><span>Peu importe</span></label>
+      <label><input type="radio" name="wx" value="beau"><span>Beau</span></label>
+      <label><input type="radio" name="wx" value="gris"><span>Gris</span></label>
+      <label><input type="radio" name="wx" value="pluie"><span>Pluie</span></label>
+      <label><input type="radio" name="wx" value="vent"><span>Vent</span></label></div></fieldset>
+     <fieldset><legend>Route maximum <output id="d-drive-o">1 h</output></legend>
+      <input type="range" id="d-drive" min="15" max="85" step="5" value="60" aria-label="Temps de route maximum en minutes"></fieldset>
+     <div class="toggles">
+      <label class="switch"><input type="checkbox" id="d-new" checked><span></span>Jamais fait</label>
+      <label class="switch"><input type="checkbox" id="d-walk"><span></span>Avec une balade</label>
+     </div>
+     <button type="button" class="cta" id="d-go"><svg><use href="#i-dice"/></svg><span>Tirer une escapade</span></button>
+     <p class="pool" id="d-pool" aria-live="polite"></p>
+    </form>
+    <div id="d-result" aria-live="polite"></div>
+   </section>
+
+   <section class="view" id="v-randos" aria-labelledby="h-randos">
+    <div class="vhead">
+     <h1 id="h-randos">Randos et balades</h1>
+     <p class="lede">Tracés officiels des offices de tourisme et sentiers balisés OpenStreetMap, avec profil sur relief IGN.</p>
+     <div class="seg seg-sm" id="r-scope">
+      <label><input type="radio" name="rscope" value="randos" checked><span>Randos nature</span></label>
+      <label><input type="radio" name="rscope" value="all"><span>Toutes les balades</span></label>
+     </div>
+     <div class="filters">
+      <label class="selectlike"><span>Distance</span><select id="r-km"><option value="">Toutes</option><option value="s">Moins de 6 km</option><option value="m">6 à 12 km</option><option value="l">Plus de 12 km</option></select></label>
+      <label class="selectlike"><span>Effort</span><select id="r-lvl"><option value="">Tous</option><option value="1">Facile</option><option value="2">Modéré</option><option value="3">Soutenu</option></select></label>
+      <label class="selectlike"><span>Milieu</span><select id="r-type"><option value="">Tous</option><option>forêt</option><option>littoral</option><option>marais</option><option>panorama</option><option>lac</option><option>campagne</option><option>ville</option></select></label>
+      <label class="switch"><input type="checkbox" id="r-loop"><span></span>Boucles</label>
+     </div>
+     <div class="sortbar"><span id="r-count"></span></div>
+    </div>
+    <ol class="list" id="r-list"></ol>
+   </section>
+
+   <section class="view" id="v-carnet" aria-labelledby="h-carnet">
+    <div class="vhead">
+     <h1 id="h-carnet">Mon carnet</h1>
+     <p class="lede" id="k-lede"></p>
+    </div>
+    <div class="kstats" id="k-stats"></div>
+    <div class="kthemes" id="k-themes"></div>
+    <h2 class="sub">Sorties</h2>
+    <ol class="timeline" id="k-log"></ol>
+    <details class="backup" id="k-backup">
+     <summary><svg><use href="#i-download"/></svg>Sauvegarde et transfert</summary>
+     <p>Le carnet vit dans ce navigateur. Télécharge-le de temps en temps, c'est ta seule copie sûre, et c'est aussi comme ça qu'on le passe du téléphone à l'ordinateur.</p>
+     <div class="btnrow">
+      <button type="button" class="btn" id="k-export"><svg><use href="#i-download"/></svg>Télécharger (.json)</button>
+      <button type="button" class="btn ghost" id="k-copy"><svg><use href="#i-copy"/></svg>Copier</button>
+      <label class="btn ghost" for="k-file"><svg><use href="#i-upload"/></svg>Importer un fichier<input type="file" id="k-file" accept=".json,application/json" hidden></label>
+     </div>
+     <label class="field"><span>Ou colle ici un carnet exporté</span><textarea id="k-paste" rows="4" spellcheck="false" placeholder='{"app":"escapades", …}'></textarea></label>
+     <div class="btnrow"><button type="button" class="btn ghost" id="k-merge">Fusionner</button><button type="button" class="btn ghost danger" id="k-replace">Remplacer tout</button></div>
+    </details>
+   </section>
+
+   <section class="view detail" id="v-detail" aria-live="polite"></section>
+  </div>
+ </aside>
+
+ <main id="mapwrap">
+  <div id="map" role="region" aria-label="Carte"></div>
+  <div class="mapctl" id="mapctl">
+   <button type="button" class="mbtn" id="m-layers" aria-label="Fonds de carte" aria-expanded="false"><svg><use href="#i-layers"/></svg></button>
+   <div class="mstack"><button type="button" class="mbtn" id="m-in" aria-label="Zoomer"><svg><use href="#i-plus"/></svg></button><button type="button" class="mbtn" id="m-out" aria-label="Dézoomer"><svg><use href="#i-minus"/></svg></button></div>
+   <button type="button" class="mbtn" id="m-locate" aria-label="Me localiser"><svg><use href="#i-locate"/></svg></button>
+  </div>
+  <div class="basemaps" id="basemaps" hidden>
+   <h3>Fond de carte</h3>
+   <div class="bm-grid" id="bm-grid"></div>
+   <h3>Calques</h3>
+   <label class="switch"><input type="checkbox" id="ov-relief" checked><span></span>Relief LiDAR</label>
+   <label class="switch"><input type="checkbox" id="ov-contours"><span></span>Courbes de niveau</label>
+   <label class="switch"><input type="checkbox" id="ov-traces" checked><span></span>Tous les tracés</label>
+   <details class="ignkey"><summary>Carte IGN SCAN 25 (clé perso)</summary>
+    <p>Le SCAN 25 (la carte de randonnée papier) est en accès restreint. Avec ta propre clé créée sur geoservices.ign.fr, il apparaît dans les fonds.</p>
+    <label class="field"><span>Clé IGN</span><input id="ign-key" type="text" autocomplete="off" spellcheck="false"></label>
+   </details>
+  </div>
+  <div class="legend" id="legend"></div>
+  <div class="hovercard" id="hovercard" hidden></div>
+ </main>
+</div>
+
+<div class="dialog" id="dialog" hidden><div class="dbox" role="alertdialog" aria-modal="true" aria-labelledby="dlg-t"><p id="dlg-t"></p><div class="btnrow"><button type="button" class="btn" id="dlg-yes">Confirmer</button><button type="button" class="btn ghost" id="dlg-no">Annuler</button></div></div></div>
+<div class="toast" id="toast" role="status" hidden><span id="toast-t"></span><button type="button" id="toast-a" hidden></button></div>
+
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
